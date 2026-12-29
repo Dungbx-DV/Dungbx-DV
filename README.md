@@ -8,16 +8,3 @@
   <p align="center">
     << A Rigby The Cat Big Fan! >>
   </p>
-
-<p align="center">
-  I’m Pansysthm3112, I'm just a newbie in the IT fields 💻.
-</p>
-
-<p align="center">
-  Credit:
-  <a href="https://github.com/pansysthm">Pansysthm3112</a>
-</p>
-
-<p align="center">
-  Last Edited on: 15/06/2026
-</p>
